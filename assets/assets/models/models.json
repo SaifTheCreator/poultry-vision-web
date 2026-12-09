@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "targets": [
+    {
+      "id": "droppings",
+      "label": "Droppings photo",
+      "subtitle": "4 diseases (healthy, cocci, salmo, ncd)",
+      "tip": "Fill the frame with one dropping",
+      "icon": "biotech"
+    },
+    {
+      "id": "bird",
+      "label": "Bird photo",
+      "subtitle": "Healthy, infectious coryza, other sick",
+      "tip": "One bird, whole body visible",
+      "icon": "pets"
+    }
+  ],
+  "networks": [
+    {
+      "id": "efficientnetb0",
+      "label": "EfficientNet-B0",
+      "description": "More accurate (recommended default)",
+      "isDefault": true
+    },
+    {
+      "id": "mobilenetv3",
+      "label": "MobileNetV3",
+      "description": "Faster on mid-range phones",
+      "isDefault": false
+    }
+  ],
+  "models": [
+    {
+      "id": "droppings_efficientnetb0_v3",
+      "targetId": "droppings",
+      "networkId": "efficientnetb0",
+      "displayName": "Droppings · EfficientNet-B0 (v3)",
+      "modelAsset": "assets/models/droppings_efficientnetb0_v3.tflite",
+      "labelsAsset": "assets/models/labels_droppings.txt",
+      "version": "v3",
+      "inputSize": 224,
+      "sizeMb": 8.17,
+      "notes": "v3: stronger augmentation, dropping crops, 40% of lab (PCR) photos in training. Farm test 97.2%, held-out lab 86.3%; passes tarp check.",
+      "prototypes": {
+        "healthy": [
+          "assets/prototypes/droppings/healthy/healthy_0.jpg",
+          "assets/prototypes/droppings/healthy/healthy_1.jpg",
+          "assets/prototypes/droppings/healthy/healthy_2.jpg",
+          "assets/prototypes/droppings/healthy/healthy_3.jpg",
+          "assets/prototypes/droppings/healthy/healthy_4.jpg",
+          "assets/prototypes/droppings/healthy/healthy_5.jpg"
+        ],
+        "cocci": [
+          "assets/prototypes/droppings/cocci/cocci_0.jpg",
+          "assets/prototypes/droppings/cocci/cocci_1.jpg",
+          "assets/prototypes/droppings/cocci/cocci_2.jpg",
+          "assets/prototypes/droppings/cocci/cocci_3.jpg",
+          "assets/prototypes/droppings/cocci/cocci_4.jpg",
+          "assets/prototypes/droppings/cocci/cocci_5.jpg"
+        ],
+        "salmo": [
+          "assets/prototypes/droppings/salmo/salmo_0.jpg",
+          "assets/prototypes/droppings/salmo/salmo_1.jpg",
+          "assets/prototypes/droppings/salmo/salmo_2.jpg",
+          "assets/prototypes/droppings/salmo/salmo_3.jpg",
+          "assets/prototypes/droppings/salmo/salmo_4.jpg",
+          "assets/prototypes/droppings/salmo/salmo_5.jpg"
+        ],
+        "ncd": [
+          "assets/prototypes/droppings/ncd/ncd_0.jpg",
+          "assets/prototypes/droppings/ncd/ncd_1.jpg",
+          "assets/prototypes/droppings/ncd/ncd_2.jpg",
+          "assets/prototypes/droppings/ncd/ncd_3.jpg",
+          "assets/prototypes/droppings/ncd/ncd_4.jpg",
+          "assets/prototypes/droppings/ncd/ncd_5.jpg"
+        ]
+      }
+    },
+    {
+      "id": "droppings_mobilenetv3large_v3",
+      "targetId": "droppings",
+      "networkId": "mobilenetv3",
+      "displayName": "Droppings · MobileNetV3 (v3)",
+      "modelAsset": "assets/models/droppings_mobilenetv3large_v3.tflite",
+      "labelsAsset": "assets/models/labels_droppings.txt",
+      "version": "v3",
+      "inputSize": 224,
+      "sizeMb": 6.07,
+      "notes": "v3, faster. Farm test 97.6%, held-out lab 84.4%; heatmaps less focused on the dropping than EfficientNet.",
+      "prototypes": {
+        "healthy": [
+          "assets/prototypes/droppings/healthy/healthy_0.jpg",
+          "assets/prototypes/droppings/healthy/healthy_1.jpg",
+          "assets/prototypes/droppings/healthy/healthy_2.jpg",
+          "assets/prototypes/droppings/healthy/healthy_3.jpg",
+          "assets/prototypes/droppings/healthy/healthy_4.jpg",
+          "assets/prototypes/droppings/healthy/healthy_5.jpg"
+        ],
+        "cocci": [
+          "assets/prototypes/droppings/cocci/cocci_0.jpg",
+          "assets/prototypes/droppings/cocci/cocci_1.jpg",
+          "assets/prototypes/droppings/cocci/cocci_2.jpg",
+          "assets/prototypes/droppings/cocci/cocci_3.jpg",
+          "assets/prototypes/droppings/cocci/cocci_4.jpg",
+          "assets/prototypes/droppings/cocci/cocci_5.jpg"
+        ],
+        "salmo": [
+          "assets/prototypes/droppings/salmo/salmo_0.jpg",
+          "assets/prototypes/droppings/salmo/salmo_1.jpg",
+          "assets/prototypes/droppings/salmo/salmo_2.jpg",
+          "assets/prototypes/droppings/salmo/salmo_3.jpg",
+          "assets/prototypes/droppings/salmo/salmo_4.jpg",
+          "assets/prototypes/droppings/salmo/salmo_5.jpg"
+        ],
+        "ncd": [
+          "assets/prototypes/droppings/ncd/ncd_0.jpg",
+          "assets/prototypes/droppings/ncd/ncd_1.jpg",
+          "assets/prototypes/droppings/ncd/ncd_2.jpg",
+          "assets/prototypes/droppings/ncd/ncd_3.jpg",
+          "assets/prototypes/droppings/ncd/ncd_4.jpg",
+          "assets/prototypes/droppings/ncd/ncd_5.jpg"
+        ]
+      }
+    },
+    {
+      "id": "bird_efficientnetb0_v2_1",
+      "targetId": "bird",
+      "networkId": "efficientnetb0",
+      "displayName": "Bird · EfficientNet-B0 (v2.1)",
+      "modelAsset": "assets/models/bird_efficientnetb0_v2_1.tflite",
+      "labelsAsset": "assets/models/labels_bird.txt",
+      "version": "v2.1",
+      "inputSize": 224,
+      "sizeMb": 8.16,
+      "notes": "v2.1: broiler shortcut fixed (burst-grouped split). Test 84.7%, macro F1 0.87, healthy F1 0.82, coryza F1 0.95.",
+      "prototypes": {}
+    },
+    {
+      "id": "bird_mobilenetv3large_v2_1",
+      "targetId": "bird",
+      "networkId": "mobilenetv3",
+      "displayName": "Bird · MobileNetV3 (v2.1)",
+      "modelAsset": "assets/models/bird_mobilenetv3large_v2_1.tflite",
+      "labelsAsset": "assets/models/labels_bird.txt",
+      "version": "v2.1",
+      "inputSize": 224,
+      "sizeMb": 6.07,
+      "notes": "v2.1: Test 82.0%, macro F1 0.85, healthy F1 0.80, coryza F1 0.97. Fastest.",
+      "prototypes": {}
+    }
+  ]
+}

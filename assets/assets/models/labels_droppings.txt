@@ -1,0 +1,4 @@
+healthy
+cocci
+salmo
+ncd
