@@ -5,7 +5,7 @@
 // Everything else in scope (app code, CanvasKit, LiteRT WASM, models, fonts):
 // cache first, saved on first fetch. index.html loads the app only after this
 // worker controls the page, so the first visit fills the cache.
-const CACHE = 'pv-ba23a352';
+const CACHE = 'pv-0004c785';
 const NAV_TIMEOUT_MS = 3000;
 
 self.addEventListener('install', (event) => {
