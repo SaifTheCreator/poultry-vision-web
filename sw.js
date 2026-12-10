@@ -5,7 +5,7 @@
 // Everything else in scope (app code, CanvasKit, LiteRT WASM, models, fonts):
 // cache first, saved on first fetch. index.html loads the app only after this
 // worker controls the page, so the first visit fills the cache.
-const CACHE = 'pv-a1064d27';
+const CACHE = 'pv-a543b312';
 const NAV_TIMEOUT_MS = 3000;
 
 self.addEventListener('install', (event) => {
@@ -25,6 +25,12 @@ self.addEventListener('activate', (event) => {
   })());
 });
 
+// Saving to the offline cache is best effort: if it fails (for example, the
+// phone's storage is full) the file is still served from the network.
+const save = (event, cache, req, res) => {
+  if (res.ok) event.waitUntil(cache.put(req, res.clone()).catch(() => {}));
+};
+
 const timeout = (ms) => new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), ms));
 
 self.addEventListener('fetch', (event) => {
@@ -36,7 +42,7 @@ self.addEventListener('fetch', (event) => {
       const cache = await caches.open(CACHE);
       try {
         const res = await Promise.race([fetch(req), timeout(NAV_TIMEOUT_MS)]);
-        if (res.ok) await cache.put(req, res.clone());
+        save(event, cache, req, res);
         return res;
       } catch (_) {
         return (await cache.match(req, { ignoreSearch: true })) ||
@@ -52,7 +58,7 @@ self.addEventListener('fetch', (event) => {
     const hit = await cache.match(req, { ignoreSearch: true });
     if (hit) return hit;
     const res = await fetch(req);
-    if (res.ok) await cache.put(req, res.clone());
+    save(event, cache, req, res);
     return res;
   })());
 });
