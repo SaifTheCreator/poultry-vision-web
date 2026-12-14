@@ -1,0 +1,313 @@
+{
+  "droppings": {
+    "healthy": {
+      "en": {
+        "name": "Healthy droppings",
+        "signs": [
+          "Firm, rounded brown or gray-brown droppings that hold their shape.",
+          "Small white cap on top from normal bird urine.",
+          "No blood, heavy mucus, or bright green watery liquid.",
+          "Occasional soft dark-brown droppings with a stronger smell are normal."
+        ],
+        "advice": "Keep litter dry, clean drinkers daily, and check droppings every morning."
+      },
+      "ar": {
+        "name": "زرق سليم",
+        "signs": [
+          "زرق متماسك وبني اللون يحافظ على شكله دون سيولة.",
+          "وجود طبقة بيضاء صغيرة في الأعلى وهو أمر طبيعي.",
+          "خالٍ من الدم أو المخاط الكثيف أو السائل الأخضر.",
+          "خروج زرق طري وبني داكن أحيانًا برائحة أقوى أمر طبيعي."
+        ],
+        "advice": "حافظ على جفاف الفرشة ونظف المساقي يوميًا وراقب الزرق كل صباح."
+      }
+    },
+    "cocci": {
+      "en": {
+        "name": "Coccidiosis",
+        "signs": [
+          "Watery droppings with bright red blood or reddish-brown streaks.",
+          "Slimy, orange-pink, or foamy diarrhea on the floor litter.",
+          "Birds may huddle, fluff feathers, and eat less feed.",
+          "Often starts in damp, dirty litter around drinkers."
+        ],
+        "advice": "Separate sick birds, dry the litter, and ask a vet for coccidiosis medicine quickly."
+      },
+      "ar": {
+        "name": "الكوكسيديا",
+        "signs": [
+          "إسهال مائي مختلط بدم أحمر فاتح أو خطوط بنية محمرة.",
+          "زرق لزج أو رغوي بلون برتقالي وردي على الفرشة.",
+          "تجمع الطيور معًا ونفش الريش وقلة تناول العلف.",
+          "تظهر غالبًا مع الفرشة الرطبة والمتسخة حول المساقي."
+        ],
+        "advice": "اعزل الطيور المصابة وجفف الفرشة واستشر الطبيب البيطري فورًا لعلاج الكوكسيديا."
+      }
+    },
+    "salmo": {
+      "en": {
+        "name": "Salmonella",
+        "signs": [
+          "Chalky white or creamy pasty diarrhea in the litter.",
+          "Sticky white droppings pasted to feathers around the vent.",
+          "Chicks may look weak, sleepy, and huddle near heat.",
+          "Can cause sudden losses, especially in young chicks."
+        ],
+        "advice": "Isolate sick birds, wash hands well, disinfect waterers, and call a vet for testing."
+      },
+      "ar": {
+        "name": "السالمونيلا",
+        "signs": [
+          "إسهال أبيض طباشيري أو كريمي لزج على الفرشة.",
+          "التصاق زرق أبيض لزج بالريش حول فتحة المجمع.",
+          "ضعف وخمول الكتاكيت وتجمعها قرب مصدر التدفئة.",
+          "قد يسبب نفوقًا مفاجئًا خاصة في الكتاكيت الصغيرة."
+        ],
+        "advice": "اعزل الطيور المريضة واغسل يديك جيدًا وطهّر المساقي واتصل بالطبيب البيطري للفحص."
+      }
+    },
+    "ncd": {
+      "en": {
+        "name": "Newcastle disease",
+        "signs": [
+          "Bright green or yellowish-green watery diarrhea.",
+          "Droppings look very wet and may spread fast across the flock.",
+          "Birds often gasp, cough, or stop eating at the same time.",
+          "May appear alongside sudden deaths or a sharp drop in eggs."
+        ],
+        "advice": "Isolate the flock at once, stop moving birds, and contact a vet urgently."
+      },
+      "ar": {
+        "name": "مرض نيوكاسل",
+        "signs": [
+          "إسهال مائي شديد بلون أخضر فاتح أو أخضر مصفر.",
+          "يكون الزرق سائلًا جدًا وقد ينتشر سريعًا بين القطيع.",
+          "يصاحبه غالبًا صعوبة تنفس أو سعال وتوقف عن الأكل.",
+          "قد يظهر مع نفوق مفاجئ أو انخفاض حاد في البيض."
+        ],
+        "advice": "اعزل القطيع فورًا وامنع نقل الطيور واتصل بالطبيب البيطري بشكل عاجل."
+      }
+    }
+  },
+  "bird": {
+    "healthy": {
+      "en": {
+        "name": "Healthy bird",
+        "signs": [
+          "Alert, active bird walking smoothly and eating well.",
+          "Bright, clear eyes and clean, dry nostrils with no swelling.",
+          "Smooth, tidy feathers lying flat against the body.",
+          "Plump, bright red comb and wattles in mature birds."
+        ],
+        "advice": "Keep good feed, clean water, and daily checks to spot changes early."
+      },
+      "ar": {
+        "name": "طائر سليم",
+        "signs": [
+          "طائر نشيط ومنتبه يتحرك بسلاسة ويأكل جيدًا.",
+          "عيون لامعة صافية وفتحات أنف نظيفة وجافة بلا تورم.",
+          "ريش ناعم ومرتب ومنطبق على الجسم بشكل طبيعي.",
+          "عرف ودلايات ممتلئة وحمراء زاهية في الطيور البالغة."
+        ],
+        "advice": "استمر بتقديم علف جيد ومياه نظيفة وافحص الطيور يوميًا لاكتشاف أي تغير مبكرًا."
+      }
+    },
+    "coryza": {
+      "en": {
+        "name": "Infectious coryza",
+        "signs": [
+          "Swollen face, cheeks, or puffy eyelids that may swell shut.",
+          "Watery to thick sticky discharge from the nose and eyes.",
+          "Strong foul smell coming from the nose or face.",
+          "Sneezing, swollen wattles, and birds eating or laying much less."
+        ],
+        "advice": "Separate sick birds, keep drinkers clean, and ask a vet about antibiotics and prevention."
+      },
+      "ar": {
+        "name": "الزكام المعدي",
+        "signs": [
+          "تورم الوجه والخدين أو انتفاخ الجفون وقد تنغلق العين.",
+          "إفرازات مائية ثم لزجة وسميكة من الأنف والعينين.",
+          "رائحة كريهة قوية تخرج من الأنف أو الوجه.",
+          "عطس وتورم في الدلايات مع قلة الأكل وانخفاض البيض."
+        ],
+        "advice": "اعزل الطيور المصابة ونظف المساقي واستشر الطبيب البيطري حول المضاد الحيوي والوقاية."
+      }
+    },
+    "other_sick": {
+      "en": {
+        "name": "Other sick bird",
+        "signs": [
+          "Hunched posture, drooping wings, ruffled feathers, and staying alone.",
+          "Pale, shrunken, or dark bluish comb and wattles.",
+          "Dark rough scabs on the comb or face (such as fowl pox).",
+          "Twisted neck, shaking head, or weak legs (such as Newcastle disease).",
+          "Gasping, rattling breath, or sudden weakness and loss of appetite."
+        ],
+        "advice": "Separate this bird from the flock immediately and show it to a local vet."
+      },
+      "ar": {
+        "name": "طائر مريض (علامات أخرى)",
+        "signs": [
+          "وقفة منحنية وأجنحة متدلية وريش منفوش وانعزال عن القطيع.",
+          "عرف شاحب أو منكمش أو مائل إلى الأزرق الداكن.",
+          "قشور داكنة أو حبوب على العرف والوجه مثل جدري الدجاج.",
+          "التواء الرقبة أو رعشة الرأس وضعف الأرجل مثل مرض نيوكاسل.",
+          "لهث أو حشرجة في التنفس مع خمول وفقدان الشهية."
+        ],
+        "advice": "اعزل هذا الطائر عن القطيع فورًا واعرضه على الطبيب البيطري لتحديد السبب."
+      }
+    }
+  },
+  "anatomy": {
+    "normal": {
+      "en": {
+        "name": "Normal organs",
+        "signs": [
+          "Smooth reddish-brown liver with even color and no spots.",
+          "Pinkish intestines with even walls, no swelling or internal blood.",
+          "Clean pink windpipe lining without blood, mucus, or yellow plugs.",
+          "Soft, uniform pink breast meat without hard ridges or white stripes."
+        ],
+        "advice": "No obvious organ damage seen; if birds are dying, ask a vet for lab testing."
+      },
+      "ar": {
+        "name": "أعضاء داخلية طبيعية",
+        "signs": [
+          "كبد أملس بلون بني محمر متجانس وخالٍ من البقع.",
+          "أمعاء وردية بجدران متساوية دون انتفاخ أو دم بداخلها.",
+          "قصبة هوائية وردية نظيفة دون دم أو مخاط أو سدادات.",
+          "لحم صدر وردي وطري دون صلابة أو خطوط بيضاء واضحة."
+        ],
+        "advice": "لا توجد علامات تلف واضحة؛ إذا استمر النفوق فاستشر الطبيب البيطري لإجراء فحص مخبري."
+      }
+    },
+    "cocci_lesion": {
+      "en": {
+        "name": "Coccidiosis gut lesions",
+        "signs": [
+          "Lower gut pouches swollen like balloons and filled with dark blood.",
+          "Firm cheesy bloody plugs inside the lower gut pouches.",
+          "Swollen intestines with tiny red bleeding spots and white specks.",
+          "Thickened gut walls containing slimy orange-pink or bloody fluid."
+        ],
+        "advice": "Dispose of the dead bird safely, wash tools, and ask a vet to treat the flock for coccidiosis."
+      },
+      "ar": {
+        "name": "آفات الكوكسيديا في الأمعاء",
+        "signs": [
+          "انتفاخ جيبي الأمعاء السفلية كالبالون وامتلاؤهما بدم داكن.",
+          "وجود كتل متجبنة مخلوطة بالدم داخل جيبي الأمعاء السفلية.",
+          "تورم الأمعاء مع بقع نزيف حمراء صغيرة ونقاط بيضاء.",
+          "سماكة جدار الأمعاء ووجود سائل لزج برتقالي أو دموي."
+        ],
+        "advice": "تخلص من الطائر النافق بأمان وطهّر الأدوات واستشر الطبيب البيطري لعلاج القطيع من الكوكسيديا."
+      }
+    },
+    "ncd_lesion": {
+      "en": {
+        "name": "Newcastle disease lesions",
+        "signs": [
+          "Pinpoint red bleeding spots on the lining of the upper stomach.",
+          "Dark red bleeding patches or sores along the inside of the gut.",
+          "Swollen dark-red bleeding spots where the lower gut pouches meet.",
+          "Red, inflamed windpipe lining with sticky mucus or tiny blood spots."
+        ],
+        "advice": "Bag the dead bird, disinfect tools and boots, and report to a vet right away."
+      },
+      "ar": {
+        "name": "آفات مرض نيوكاسل الداخلية",
+        "signs": [
+          "نقاط نزيف حمراء دقيقة على بطانة المعدة العلوية (الغدية).",
+          "بقع نزيف حمراء داكنة أو تقرحات على بطانة الأمعاء.",
+          "تورم ونزيف أحمر داكن عند التقاء جيبي الأمعاء السفلية.",
+          "احمرار والتهاب بطانة القصبة الهوائية مع مخاط أو بقع دم."
+        ],
+        "advice": "ضع الطائر النافق في كيس محكم وطهّر الأدوات والأحذية وأبلغ الطبيب البيطري فورًا."
+      }
+    },
+    "woody_breast": {
+      "en": {
+        "name": "Woody breast",
+        "signs": [
+          "Raw breast meat feels abnormally hard, stiff, or rubbery to touch.",
+          "Breast looks pale, unusually thick, or bulging at the top end.",
+          "Clear, slightly sticky gel-like fluid on the meat surface.",
+          "Tiny red surface spots and white lines often appear together."
+        ],
+        "advice": "Not an infectious disease and safe to eat, but review fast growth and diet with a poultry advisor."
+      },
+      "ar": {
+        "name": "الصدر الخشبي",
+        "signs": [
+          "لحم الصدر النيء قاسٍ وصلب أو مطاطي بشكل غير طبيعي.",
+          "يبدو الصدر شاحبًا وسميكًا أو بارزًا عند طرفه العلوي.",
+          "وجود طبقة رقيقة من سائل لزج شفاف على سطح اللحم.",
+          "تظهر معه أحيانًا نقاط حمراء سطحية صغيرة وخطوط بيضاء."
+        ],
+        "advice": "ليست عدوى واللحم آمن للأكل، لكن راجع سرعة النمو وبرنامج التغذية مع مختص دواجن."
+      }
+    },
+    "white_striping": {
+      "en": {
+        "name": "White striping",
+        "signs": [
+          "Thin or thick white lines running along the breast muscle grain.",
+          "Lines look like pale fat streaks across raw breast fillets.",
+          "Most common in heavy, fast-growing meat chickens.",
+          "Meat stays mostly soft unless woody breast is also present."
+        ],
+        "advice": "Safe to eat and not contagious; it is a meat quality issue linked to rapid growth."
+      },
+      "ar": {
+        "name": "التخطيط الأبيض في الصدر",
+        "signs": [
+          "خطوط بيضاء رفيعة أو سميكة تمتد مع اتجاه ألياف الصدر.",
+          "تبدو الخطوط كعروق دهنية شاحبة على سطح لحم الصدر.",
+          "تكثر في دجاج التسمين الثقيل سريع النمو.",
+          "يبقى اللحم طريًا غالبًا ما لم يصاحبه الصدر الخشبي."
+        ],
+        "advice": "اللحم آمن للأكل وليست حالة معدية؛ بل مشكلة جودة لحم مرتبطة بسرعة النمو."
+      }
+    }
+  },
+  "confidence": {
+    "high": {
+      "en": "High match (90% or above): the model is very sure, but still check the signs.",
+      "ar": "تطابق مرتفع (90% فأكثر): النموذج واثق جدًا، لكن تحقّق من العلامات أيضًا."
+    },
+    "medium": {
+      "en": "Medium match (60–89%): the model is fairly sure; compare with the signs and retake if unclear.",
+      "ar": "تطابق متوسط (60–89%): النموذج متأكد إلى حد معقول؛ قارن بالعلامات وأعد التصوير إن لم تتضح."
+    },
+    "low": {
+      "en": "Low match (below 60%): not sure—take a clearer, closer photo in good light.",
+      "ar": "تطابق منخفض (أقل من 60%): غير متأكد — التقط صورة أوضح وأقرب في إضاءة جيدة."
+    }
+  },
+  "heatmap_note": {
+    "en": "Red and yellow areas show the parts of the photo that influenced the result most.",
+    "ar": "المناطق الحمراء والصفراء توضح أجزاء الصورة التي أثّرت أكثر في النتيجة."
+  },
+  "disclaimer": {
+    "en": "This app is a screening aid only, not a veterinary diagnosis; always consult a veterinarian before treating your flock.",
+    "ar": "هذا التطبيق أداة فحص أولي فقط وليس تشخيصًا بيطريًا؛ استشر طبيبًا بيطريًا قبل علاج قطيعك."
+  },
+  "sources": [
+    "https://www.msdvetmanual.com/poultry/coccidiosis-in-poultry/coccidiosis-in-poultry",
+    "https://www.msdvetmanual.com/poultry/salmonelloses-in-poultry/pullorum-disease-in-poultry",
+    "https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/fowl-typhoid",
+    "https://www.msdvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry",
+    "https://www.msdvetmanual.com/poultry/infectious-coryza/infectious-coryza",
+    "https://www.msdvetmanual.com/poultry/fowlpox/fowlpox-in-chickens-and-turkeys",
+    "https://www.msdvetmanual.com/poultry/myopathies-in-poultry/genetic-myopathy-in-poultry",
+    "https://www.woah.org/en/disease/newcastle-disease/",
+    "https://www.woah.org/fileadmin/Home/eng/Animal_Health_in_the_World/docs/pdf/Disease_cards/NEWCASTLE_DISEASE.pdf",
+    "https://www.fao.org/4/ac802e/ac802e0n.htm",
+    "https://extension.msstate.edu/publications/poultry-disease-diagnosis",
+    "https://extension.psu.edu/managing-chicken-coccidiosis-in-small-flocks-during-summer",
+    "https://fieldreport.caes.uga.edu/publications/B1472/white-striping-in-broiler-breast-meat/",
+    "https://poultry.extension.org/articles/poultry-health/common-signs-of-illness-in-poultry/",
+    "https://extension.missouri.edu/publications/g8904"
+  ]
+}
