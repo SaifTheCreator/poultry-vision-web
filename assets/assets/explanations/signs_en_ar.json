@@ -313,6 +313,46 @@
         ],
         "advice": "اللحم آمن للأكل وليست حالة معدية؛ بل مشكلة جودة لحم مرتبطة بسرعة النمو."
       }
+    },
+    "days_1_3": {
+      "en": {
+        "name": "Short cold storage (1-3 days)",
+        "signs": [
+          "Even pink to light-red colour.",
+          "Moist, glossy surface.",
+          "Little liquid around the piece."
+        ],
+        "advice": "Looks like recently stored meat. A photo cannot judge smell, temperature history or safety: always follow the use-by date."
+      },
+      "ar": {
+        "name": "تخزين بارد قصير (1-3 أيام)",
+        "signs": [
+          "لون وردي إلى أحمر فاتح متجانس.",
+          "سطح رطب ولامع.",
+          "سائل قليل حول القطعة."
+        ],
+        "advice": "يبدو كلحم مخزّن حديثاً. لا تستطيع الصورة الحكم على الرائحة أو ظروف التبريد أو السلامة: اتبع دائماً تاريخ انتهاء الصلاحية."
+      }
+    },
+    "days_5_7": {
+      "en": {
+        "name": "Longer cold storage (5-7 days)",
+        "signs": [
+          "Duller, darker or greyish areas.",
+          "Drier, more matte surface with darker edges.",
+          "More liquid around the piece."
+        ],
+        "advice": "Looks like meat stored for longer. Check the smell and use-by date before cooking; a sour smell or slime means do not eat it."
+      },
+      "ar": {
+        "name": "تخزين بارد أطول (5-7 أيام)",
+        "signs": [
+          "مناطق باهتة أو أغمق أو مائلة إلى الرمادي.",
+          "سطح أجف وأقل لمعاناً مع حواف أغمق.",
+          "سائل أكثر حول القطعة."
+        ],
+        "advice": "يبدو كلحم خُزّن مدة أطول. تحقق من الرائحة وتاريخ الصلاحية قبل الطهي؛ الرائحة الحامضة أو اللزوجة تعني أنه لا يصلح للأكل."
+      }
     }
   },
   "confidence": {
@@ -356,6 +396,7 @@
     "https://www.msdvetmanual.com/poultry/inclusion-body-hepatitis-and-hepatitis-hydropericardium-syndrome/inclusion-body-hepatitis-and-hepatitis-hydropericardium-syndrome-in-poultry",
     "https://www.msdvetmanual.com/poultry/poisonings/poisonings-in-poultry",
     "https://www.msdvetmanual.com/poultry/mycotoxicoses-in-poultry/mycotoxicoses-in-poultry",
-    "https://www.msdvetmanual.com/poultry/fatty-liver-hemorrhagic-syndrome/fatty-liver-hemorrhagic-syndrome-in-poultry"
+    "https://www.msdvetmanual.com/poultry/fatty-liver-hemorrhagic-syndrome/fatty-liver-hemorrhagic-syndrome-in-poultry",
+    "https://doi.org/10.3390/electronics15214976"
   ]
 }

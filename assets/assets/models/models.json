@@ -14,6 +14,13 @@
       "subtitle": "Healthy, infectious coryza, other sick",
       "tip": "One bird, whole body visible",
       "icon": "pets"
+    },
+    {
+      "id": "anatomy",
+      "label": "Chicken meat photo",
+      "subtitle": "Raw cut after slaughter: stored 1-3 or 5-7 days",
+      "tip": "One piece on a light background, from above",
+      "icon": "restaurant"
     }
   ],
   "networks": [
@@ -147,6 +154,19 @@
       "inputSize": 224,
       "sizeMb": 6.06,
       "notes": "v3: Test 77.4% on 979 photos, macro F1 0.76, coryza F1 0.69. Fastest.",
+      "prototypes": {}
+    },
+    {
+      "id": "anatomy_mobilenetv3large_v1",
+      "targetId": "anatomy",
+      "networkId": "mobilenetv3",
+      "displayName": "Chicken meat · MobileNetV3 (v1)",
+      "modelAsset": "assets/models/anatomy_mobilenetv3large_v1.tflite",
+      "labelsAsset": "assets/models/labels_anatomy.txt",
+      "version": "v1",
+      "inputSize": 224,
+      "sizeMb": 6.07,
+      "notes": "Storage time of raw chicken (vacuum-packed, 4 C), not spoilage. Test 84.3% on two whole days it never saw (3000 photos), macro F1 0.84. Data: Kaggle chickenparts (CC BY 4.0). EfficientNet-B0 failed this test, so this model is used for both network choices.",
       "prototypes": {}
     }
   ]
