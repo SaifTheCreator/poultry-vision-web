@@ -124,29 +124,29 @@
       }
     },
     {
-      "id": "bird_efficientnetb0_v2_1",
+      "id": "bird_efficientnetb0_v3",
       "targetId": "bird",
       "networkId": "efficientnetb0",
-      "displayName": "Bird · EfficientNet-B0 (v2.1)",
-      "modelAsset": "assets/models/bird_efficientnetb0_v2_1.tflite",
+      "displayName": "Bird · EfficientNet-B0 (v3)",
+      "modelAsset": "assets/models/bird_efficientnetb0_v3.tflite",
       "labelsAsset": "assets/models/labels_bird.txt",
-      "version": "v2.1",
+      "version": "v3",
       "inputSize": 224,
       "sizeMb": 8.16,
-      "notes": "v2.1: broiler shortcut fixed (burst-grouped split). Test 84.7%, macro F1 0.87, healthy F1 0.82, coryza F1 0.95.",
+      "notes": "v3: 905 coryza photos from 17 sources (was 244). Test 77.2% on 979 photos, macro F1 0.76, coryza F1 0.68.",
       "prototypes": {}
     },
     {
-      "id": "bird_mobilenetv3large_v2_1",
+      "id": "bird_mobilenetv3large_v3",
       "targetId": "bird",
       "networkId": "mobilenetv3",
-      "displayName": "Bird · MobileNetV3 (v2.1)",
-      "modelAsset": "assets/models/bird_mobilenetv3large_v2_1.tflite",
+      "displayName": "Bird · MobileNetV3 (v3)",
+      "modelAsset": "assets/models/bird_mobilenetv3large_v3.tflite",
       "labelsAsset": "assets/models/labels_bird.txt",
-      "version": "v2.1",
+      "version": "v3",
       "inputSize": 224,
-      "sizeMb": 6.07,
-      "notes": "v2.1: Test 82.0%, macro F1 0.85, healthy F1 0.80, coryza F1 0.97. Fastest.",
+      "sizeMb": 6.06,
+      "notes": "v3: Test 77.4% on 979 photos, macro F1 0.76, coryza F1 0.69. Fastest.",
       "prototypes": {}
     }
   ]

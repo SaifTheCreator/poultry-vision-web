@@ -226,6 +226,50 @@
         "advice": "ضع الطائر النافق في كيس محكم وطهّر الأدوات والأحذية وأبلغ الطبيب البيطري فورًا."
       }
     },
+    "gizzard_erosion": {
+      "en": {
+        "name": "Gizzard erosion",
+        "signs": [
+          "Tough inner lining of the gizzard cracked, peeling or worn away in patches.",
+          "Brown, green or black stained patches on the gizzard lining.",
+          "Small ulcers or bleeding spots where the lining has worn through.",
+          "Lining thin and rough instead of thick, smooth and yellow."
+        ],
+        "advice": "Ask a vet to check the feed for moulds or toxins and to test the flock for adenovirus."
+      },
+      "ar": {
+        "name": "تآكل بطانة القانصة",
+        "signs": [
+          "تشقق البطانة الداخلية الصلبة للقانصة أو تقشرها أو تآكلها في بقع.",
+          "بقع ملونة بالبني أو الأخضر أو الأسود على بطانة القانصة.",
+          "قرح صغيرة أو بقع نزيف حيث تآكلت البطانة.",
+          "بطانة رقيقة وخشنة بدلاً من أن تكون سميكة وملساء وصفراء."
+        ],
+        "advice": "اطلب من الطبيب البيطري فحص العلف بحثاً عن العفن أو السموم وفحص القطيع للكشف عن الفيروس الغدي."
+      }
+    },
+    "liver_lesion": {
+      "en": {
+        "name": "Liver lesions",
+        "signs": [
+          "Liver larger than normal, pale, yellow or greasy instead of reddish-brown.",
+          "Soft liver that tears easily, often with blood clots or bleeding on it.",
+          "White or yellow spots or patches of dead tissue on the liver.",
+          "Red and pale mottled pattern across the liver surface."
+        ],
+        "advice": "Ask a vet to find the cause (diet, infection or toxins) with lab tests before treating the flock."
+      },
+      "ar": {
+        "name": "آفات الكبد",
+        "signs": [
+          "كبد أكبر من الطبيعي، شاحب أو أصفر أو دهني بدلاً من اللون البني المحمر.",
+          "كبد طري يتمزق بسهولة، وغالباً ما تكون عليه جلطات أو نزيف.",
+          "بقع بيضاء أو صفراء أو مناطق من نسيج ميت على الكبد.",
+          "نمط مبقع بالأحمر والباهت على سطح الكبد."
+        ],
+        "advice": "اطلب من الطبيب البيطري تحديد السبب (الغذاء أو العدوى أو السموم) بالفحوص المخبرية قبل علاج القطيع."
+      }
+    },
     "woody_breast": {
       "en": {
         "name": "Woody breast",
@@ -308,6 +352,10 @@
     "https://extension.psu.edu/managing-chicken-coccidiosis-in-small-flocks-during-summer",
     "https://fieldreport.caes.uga.edu/publications/B1472/white-striping-in-broiler-breast-meat/",
     "https://poultry.extension.org/articles/poultry-health/common-signs-of-illness-in-poultry/",
-    "https://extension.missouri.edu/publications/g8904"
+    "https://extension.missouri.edu/publications/g8904",
+    "https://www.msdvetmanual.com/poultry/inclusion-body-hepatitis-and-hepatitis-hydropericardium-syndrome/inclusion-body-hepatitis-and-hepatitis-hydropericardium-syndrome-in-poultry",
+    "https://www.msdvetmanual.com/poultry/poisonings/poisonings-in-poultry",
+    "https://www.msdvetmanual.com/poultry/mycotoxicoses-in-poultry/mycotoxicoses-in-poultry",
+    "https://www.msdvetmanual.com/poultry/fatty-liver-hemorrhagic-syndrome/fatty-liver-hemorrhagic-syndrome-in-poultry"
   ]
 }
