@@ -35,6 +35,12 @@
       "label": "MobileNetV3",
       "description": "Faster on mid-range phones",
       "isDefault": false
+    },
+    {
+      "id": "efficientnetv2b0",
+      "label": "EfficientNetV2-B0",
+      "description": "Bird photos: most accurate, slower",
+      "isDefault": false
     }
   ],
   "models": [
@@ -131,29 +137,31 @@
       }
     },
     {
-      "id": "bird_efficientnetb0_v3",
+      "id": "bird_mobilenetv3large_v4_tta",
       "targetId": "bird",
-      "networkId": "efficientnetb0",
-      "displayName": "Bird · EfficientNet-B0 (v3)",
-      "modelAsset": "assets/models/bird_efficientnetb0_v3.tflite",
+      "networkId": "mobilenetv3",
+      "displayName": "Bird · MobileNetV3 (v4)",
+      "modelAsset": "assets/models/bird_mobilenetv3large_v4_tta.tflite",
       "labelsAsset": "assets/models/labels_bird.txt",
-      "version": "v3",
+      "version": "v4",
       "inputSize": 224,
-      "sizeMb": 8.16,
-      "notes": "v3: 905 coryza photos from 17 sources (was 244). Test 77.2% on 979 photos, macro F1 0.76, coryza F1 0.68.",
+      "sizeMb": 6.08,
+      "notSureBelow": 0.7,
+      "notes": "v4: full fine-tuning, label smoothing, photo + mirrored photo averaged. Best on validation (83.2%). Test 80.9% on 979 photos (v3: 77.4%), coryza F1 0.72. Says Not sure below 70%: answers 75% of test photos, 87% of those right.",
       "prototypes": {}
     },
     {
-      "id": "bird_mobilenetv3large_v3",
+      "id": "bird_efficientnetv2b0_v4",
       "targetId": "bird",
-      "networkId": "mobilenetv3",
-      "displayName": "Bird · MobileNetV3 (v3)",
-      "modelAsset": "assets/models/bird_mobilenetv3large_v3.tflite",
+      "networkId": "efficientnetv2b0",
+      "displayName": "Bird · EfficientNetV2-B0 (v4)",
+      "modelAsset": "assets/models/bird_efficientnetv2b0_v4.tflite",
       "labelsAsset": "assets/models/labels_bird.txt",
-      "version": "v3",
+      "version": "v4",
       "inputSize": 224,
-      "sizeMb": 6.06,
-      "notes": "v3: Test 77.4% on 979 photos, macro F1 0.76, coryza F1 0.69. Fastest.",
+      "sizeMb": 11.86,
+      "notSureBelow": 0.71,
+      "notes": "v4, second choice: validation 82.6%, test 82.0% on 979 photos, coryza F1 0.75. Says Not sure below 71%: answers 77% of test photos, 87% of those right.",
       "prototypes": {}
     },
     {
