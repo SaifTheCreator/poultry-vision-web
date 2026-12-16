@@ -1,0 +1,4 @@
+normal
+ncd_lesion
+gizzard_erosion
+cocci_lesion

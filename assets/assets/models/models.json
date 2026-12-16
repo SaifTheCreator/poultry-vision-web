@@ -21,6 +21,13 @@
       "subtitle": "Raw cut after slaughter: stored 1-3 or 5-7 days",
       "tip": "One piece on a light background, from above",
       "icon": "restaurant"
+    },
+    {
+      "id": "organs",
+      "label": "Inside organs photo",
+      "subtitle": "Opened bird: normal, Newcastle-type bleeding, gizzard erosion, coccidiosis",
+      "tip": "One organ (gizzard or gut) filling the photo, good light",
+      "icon": "organs"
     }
   ],
   "networks": [
@@ -137,31 +144,31 @@
       }
     },
     {
-      "id": "bird_mobilenetv3large_v4_tta",
+      "id": "bird_efficientnetv2b0_v6",
       "targetId": "bird",
-      "networkId": "mobilenetv3",
-      "displayName": "Bird · MobileNetV3 (v4)",
-      "modelAsset": "assets/models/bird_mobilenetv3large_v4_tta.tflite",
+      "networkId": "efficientnetv2b0",
+      "displayName": "Bird · EfficientNetV2-B0 (v6)",
+      "modelAsset": "assets/models/bird_efficientnetv2b0_v6.tflite",
       "labelsAsset": "assets/models/labels_bird.txt",
-      "version": "v4",
+      "version": "v6",
       "inputSize": 224,
-      "sizeMb": 6.08,
-      "notSureBelow": 0.7,
-      "notes": "v4: full fine-tuning, label smoothing, photo + mirrored photo averaged. Best on validation (83.2%). Test 80.9% on 979 photos (v3: 77.4%), coryza F1 0.72. Says Not sure below 70%: answers 75% of test photos, 87% of those right.",
+      "sizeMb": 11.86,
+      "notSureBelow": 0.56,
+      "notes": "v6: v4 photos plus 7 new open sets in training only (same validation and test photos as v3-v5). Best on validation (85.5%). Test 84.6% on 979 photos (v4: 80.9%), coryza F1 0.86. Says Not sure below 56%: answers 88% of test photos, 90% of those right.",
       "prototypes": {}
     },
     {
-      "id": "bird_efficientnetv2b0_v4",
+      "id": "bird_mobilenetv3large_v6_tta",
       "targetId": "bird",
-      "networkId": "efficientnetv2b0",
-      "displayName": "Bird · EfficientNetV2-B0 (v4)",
-      "modelAsset": "assets/models/bird_efficientnetv2b0_v4.tflite",
+      "networkId": "mobilenetv3",
+      "displayName": "Bird · MobileNetV3 (v6)",
+      "modelAsset": "assets/models/bird_mobilenetv3large_v6_tta.tflite",
       "labelsAsset": "assets/models/labels_bird.txt",
-      "version": "v4",
+      "version": "v6",
       "inputSize": 224,
-      "sizeMb": 11.86,
-      "notSureBelow": 0.71,
-      "notes": "v4, second choice: validation 82.6%, test 82.0% on 979 photos, coryza F1 0.75. Says Not sure below 71%: answers 77% of test photos, 87% of those right.",
+      "sizeMb": 6.08,
+      "notSureBelow": 0.61,
+      "notes": "v6 fast choice: photo + mirrored photo averaged. Validation 85.1%, test 85.0% on 979 photos, coryza F1 0.83. Says Not sure below 61%: answers 88% of test photos, 89% of those right.",
       "prototypes": {}
     },
     {
@@ -175,6 +182,34 @@
       "inputSize": 224,
       "sizeMb": 6.07,
       "notes": "Storage time of raw chicken (vacuum-packed, 4 C), not spoilage. Test 84.3% on two whole days it never saw (3000 photos), macro F1 0.84. Data: Kaggle chickenparts (CC BY 4.0). EfficientNet-B0 failed this test, so this model is used for both network choices.",
+      "prototypes": {}
+    },
+    {
+      "id": "organs_efficientnetb0_v3",
+      "targetId": "organs",
+      "networkId": "efficientnetb0",
+      "displayName": "Inside organs · EfficientNet-B0 (v3)",
+      "modelAsset": "assets/models/organs_efficientnetb0_v3.tflite",
+      "labelsAsset": "assets/models/labels_organs.txt",
+      "version": "v3",
+      "inputSize": 224,
+      "sizeMb": 8.16,
+      "notSureBelow": 0.56,
+      "notes": "Best on validation (87.4%). Test 85.9% on 142 photos, macro F1 0.84 (normal 0.91, Newcastle-type bleeding 0.59, gizzard erosion 0.87, coccidiosis 1.00). Coccidiosis photos come from one set (Evet-Africa, AGPL-3.0, mostly textbook and web photos). Data: 4 Roboflow Universe sets (CC BY 4.0) + Evet-Africa, 951 photos. Says Not sure below 56%.",
+      "prototypes": {}
+    },
+    {
+      "id": "organs_mobilenetv3large_v3_tta",
+      "targetId": "organs",
+      "networkId": "mobilenetv3",
+      "displayName": "Inside organs · MobileNetV3 (v3)",
+      "modelAsset": "assets/models/organs_mobilenetv3large_v3_tta.tflite",
+      "labelsAsset": "assets/models/labels_organs.txt",
+      "version": "v3",
+      "inputSize": 224,
+      "sizeMb": 6.09,
+      "notSureBelow": 0.51,
+      "notes": "Faster choice: photo + mirrored photo averaged. Validation 86.0%, test 81.7% on 142 photos, macro F1 0.77. Says Not sure below 51%.",
       "prototypes": {}
     }
   ]

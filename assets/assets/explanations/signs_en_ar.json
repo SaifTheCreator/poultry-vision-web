@@ -355,6 +355,94 @@
       }
     }
   },
+  "organs": {
+    "normal": {
+      "en": {
+        "name": "Normal organs",
+        "signs": [
+          "Smooth reddish-brown liver with even color and no spots.",
+          "Pinkish intestines with even walls, no swelling or internal blood.",
+          "Clean pink windpipe lining without blood, mucus, or yellow plugs."
+        ],
+        "advice": "No obvious organ damage seen; if birds are dying, ask a vet for lab testing."
+      },
+      "ar": {
+        "name": "أعضاء داخلية طبيعية",
+        "signs": [
+          "كبد أملس بلون بني محمر متجانس وخالٍ من البقع.",
+          "أمعاء وردية بجدران متساوية دون انتفاخ أو دم بداخلها.",
+          "قصبة هوائية وردية نظيفة دون دم أو مخاط أو سدادات."
+        ],
+        "advice": "لا توجد علامات تلف واضحة؛ إذا استمر النفوق فاستشر الطبيب البيطري لإجراء فحص مخبري."
+      }
+    },
+    "ncd_lesion": {
+      "en": {
+        "name": "Newcastle disease lesions",
+        "signs": [
+          "Pinpoint red bleeding spots on the lining of the upper stomach.",
+          "Dark red bleeding patches or sores along the inside of the gut.",
+          "Swollen dark-red bleeding spots where the lower gut pouches meet.",
+          "Red, inflamed windpipe lining with sticky mucus or tiny blood spots."
+        ],
+        "advice": "Bag the dead bird, disinfect tools and boots, and report to a vet right away."
+      },
+      "ar": {
+        "name": "آفات مرض نيوكاسل الداخلية",
+        "signs": [
+          "نقاط نزيف حمراء دقيقة على بطانة المعدة العلوية (الغدية).",
+          "بقع نزيف حمراء داكنة أو تقرحات على بطانة الأمعاء.",
+          "تورم ونزيف أحمر داكن عند التقاء جيبي الأمعاء السفلية.",
+          "احمرار والتهاب بطانة القصبة الهوائية مع مخاط أو بقع دم."
+        ],
+        "advice": "ضع الطائر النافق في كيس محكم وطهّر الأدوات والأحذية وأبلغ الطبيب البيطري فورًا."
+      }
+    },
+    "gizzard_erosion": {
+      "en": {
+        "name": "Gizzard erosion",
+        "signs": [
+          "Tough inner lining of the gizzard cracked, peeling or worn away in patches.",
+          "Brown, green or black stained patches on the gizzard lining.",
+          "Small ulcers or bleeding spots where the lining has worn through.",
+          "Lining thin and rough instead of thick, smooth and yellow."
+        ],
+        "advice": "Ask a vet to check the feed for moulds or toxins and to test the flock for adenovirus."
+      },
+      "ar": {
+        "name": "تآكل بطانة القانصة",
+        "signs": [
+          "تشقق البطانة الداخلية الصلبة للقانصة أو تقشرها أو تآكلها في بقع.",
+          "بقع ملونة بالبني أو الأخضر أو الأسود على بطانة القانصة.",
+          "قرح صغيرة أو بقع نزيف حيث تآكلت البطانة.",
+          "بطانة رقيقة وخشنة بدلاً من أن تكون سميكة وملساء وصفراء."
+        ],
+        "advice": "اطلب من الطبيب البيطري فحص العلف بحثاً عن العفن أو السموم وفحص القطيع للكشف عن الفيروس الغدي."
+      }
+    },
+    "cocci_lesion": {
+      "en": {
+        "name": "Coccidiosis gut lesions",
+        "signs": [
+          "Lower gut pouches swollen like balloons and filled with dark blood.",
+          "Firm cheesy bloody plugs inside the lower gut pouches.",
+          "Swollen intestines with tiny red bleeding spots and white specks.",
+          "Thickened gut walls containing slimy orange-pink or bloody fluid."
+        ],
+        "advice": "Dispose of the dead bird safely, wash tools, and ask a vet to treat the flock for coccidiosis."
+      },
+      "ar": {
+        "name": "آفات الكوكسيديا في الأمعاء",
+        "signs": [
+          "انتفاخ جيبي الأمعاء السفلية كالبالون وامتلاؤهما بدم داكن.",
+          "وجود كتل متجبنة مخلوطة بالدم داخل جيبي الأمعاء السفلية.",
+          "تورم الأمعاء مع بقع نزيف حمراء صغيرة ونقاط بيضاء.",
+          "سماكة جدار الأمعاء ووجود سائل لزج برتقالي أو دموي."
+        ],
+        "advice": "تخلص من الطائر النافق بأمان وطهّر الأدوات واستشر الطبيب البيطري لعلاج القطيع من الكوكسيديا."
+      }
+    }
+  },
   "confidence": {
     "high": {
       "en": "High match (90% or above): the model is very sure, but still check the signs.",
