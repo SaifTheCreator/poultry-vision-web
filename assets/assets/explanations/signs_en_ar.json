@@ -441,6 +441,28 @@
         ],
         "advice": "تخلص من الطائر النافق بأمان وطهّر الأدوات واستشر الطبيب البيطري لعلاج القطيع من الكوكسيديا."
       }
+    },
+    "liver_lesion": {
+      "en": {
+        "name": "Liver lesions",
+        "signs": [
+          "Liver larger than normal, pale, yellow or greasy instead of reddish-brown.",
+          "Soft liver that tears easily, often with blood clots or bleeding on it.",
+          "White or yellow spots or patches of dead tissue on the liver.",
+          "Red and pale mottled pattern across the liver surface."
+        ],
+        "advice": "Ask a vet to find the cause (diet, infection or toxins) with lab tests before treating the flock."
+      },
+      "ar": {
+        "name": "آفات الكبد",
+        "signs": [
+          "كبد أكبر من الطبيعي، شاحب أو أصفر أو دهني بدلاً من اللون البني المحمر.",
+          "كبد طري يتمزق بسهولة، وغالباً ما تكون عليه جلطات أو نزيف.",
+          "بقع بيضاء أو صفراء أو مناطق من نسيج ميت على الكبد.",
+          "نمط مبقع بالأحمر والباهت على سطح الكبد."
+        ],
+        "advice": "اطلب من الطبيب البيطري تحديد السبب (الغذاء أو العدوى أو السموم) بالفحوص المخبرية قبل علاج القطيع."
+      }
     }
   },
   "confidence": {

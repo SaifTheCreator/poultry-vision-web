@@ -25,8 +25,8 @@
     {
       "id": "organs",
       "label": "Inside organs photo",
-      "subtitle": "Opened bird: normal, Newcastle-type bleeding, gizzard erosion, coccidiosis",
-      "tip": "One organ (gizzard or gut) filling the photo, good light",
+      "subtitle": "Opened bird: normal, Newcastle-type bleeding, gizzard erosion, coccidiosis, liver lesions",
+      "tip": "One organ (gizzard, gut or liver) filling the photo, good light",
       "icon": "organs"
     }
   ],
@@ -185,31 +185,31 @@
       "prototypes": {}
     },
     {
-      "id": "organs_efficientnetb0_v3",
+      "id": "organs_efficientnetv2b0_v4_tta",
       "targetId": "organs",
       "networkId": "efficientnetb0",
-      "displayName": "Inside organs · EfficientNet-B0 (v3)",
-      "modelAsset": "assets/models/organs_efficientnetb0_v3.tflite",
+      "displayName": "Inside organs · EfficientNetV2-B0 (v4)",
+      "modelAsset": "assets/models/organs_efficientnetv2b0_v4_tta.tflite",
       "labelsAsset": "assets/models/labels_organs.txt",
-      "version": "v3",
+      "version": "v4",
       "inputSize": 224,
-      "sizeMb": 8.16,
-      "notSureBelow": 0.56,
-      "notes": "Best on validation (87.4%). Test 85.9% on 142 photos, macro F1 0.84 (normal 0.91, Newcastle-type bleeding 0.59, gizzard erosion 0.87, coccidiosis 1.00). Coccidiosis photos come from one set (Evet-Africa, AGPL-3.0, mostly textbook and web photos). Data: 4 Roboflow Universe sets (CC BY 4.0) + Evet-Africa, 951 photos. Says Not sure below 56%.",
+      "sizeMb": 11.94,
+      "notSureBelow": 0.46,
+      "notes": "Best on validation (88.4%, photo + mirrored photo averaged). Test 89.5% on 266 photos, macro F1 0.86 (normal 0.93, Newcastle-type bleeding 0.61, gizzard erosion 0.86, coccidiosis 0.93, liver lesions 0.95). Data: 9 open sets, 1,768 photos: 4 Roboflow Universe organ sets + 5 new ones for coccidiosis, liver and normal organs (CC BY 4.0), and Evet-Africa coccidiosis (AGPL-3.0). Says Not sure below 46%.",
       "prototypes": {}
     },
     {
-      "id": "organs_mobilenetv3large_v3_tta",
+      "id": "organs_mobilenetv3large_v4_tta",
       "targetId": "organs",
       "networkId": "mobilenetv3",
-      "displayName": "Inside organs · MobileNetV3 (v3)",
-      "modelAsset": "assets/models/organs_mobilenetv3large_v3_tta.tflite",
+      "displayName": "Inside organs · MobileNetV3 (v4)",
+      "modelAsset": "assets/models/organs_mobilenetv3large_v4_tta.tflite",
       "labelsAsset": "assets/models/labels_organs.txt",
-      "version": "v3",
+      "version": "v4",
       "inputSize": 224,
       "sizeMb": 6.09,
-      "notSureBelow": 0.51,
-      "notes": "Faster choice: photo + mirrored photo averaged. Validation 86.0%, test 81.7% on 142 photos, macro F1 0.77. Says Not sure below 51%.",
+      "notSureBelow": 0.56,
+      "notes": "Faster choice: photo + mirrored photo averaged. Validation 87.3%, test 89.8% on 266 photos, macro F1 0.86. Says Not sure below 56%.",
       "prototypes": {}
     }
   ]
